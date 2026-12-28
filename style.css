@@ -1,0 +1,35 @@
+.container {
+    width: min(90%, 520px);
+    margin: 40px auto;
+    padding: 28px;
+    background: #ffffff;
+    color: #1f2937;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(31, 41, 55, 0.12);
+    direction: rtl;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    line-height: 1.8;
+    text-align: right;
+}
+
+.container h1 {
+    margin: 0 0 20px;
+    color: #2563eb;
+    font-size: clamp(24px, 5vw, 36px);
+    text-align: center;
+}
+
+.container p {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+.container hr {
+    border: 0;
+    height: 1px;
+    margin: 18px 0;
+    background: #e5e7eb;
+}
